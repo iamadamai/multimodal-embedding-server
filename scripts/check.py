@@ -14,7 +14,7 @@ import mlx.core as mx
 import numpy as np
 from PIL import Image
 
-from mlx_serve_embeddings.embedder import Embedder, Item
+from multimodal_embedding_server.embedder import Embedder, Item
 
 QUERY = "Retrieve images or text relevant to the user's query."
 model_name = sys.argv[1] if len(sys.argv) > 1 else "Qwen/Qwen3-VL-Embedding-2B"

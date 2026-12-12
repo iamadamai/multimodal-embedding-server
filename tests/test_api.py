@@ -5,8 +5,8 @@ import numpy as np
 from fastapi.testclient import TestClient
 from PIL import Image
 
-from mlx_serve_embeddings.api import create_app
-from mlx_serve_embeddings.embedder import MAX_PIXELS, MIN_PIXELS, TILE, Embedding, tile_size
+from multimodal_embedding_server.api import create_app
+from multimodal_embedding_server.embedder import MAX_PIXELS, MIN_PIXELS, TILE, Embedding, tile_size
 
 DIMENSIONS = 64
 

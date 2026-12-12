@@ -1019,7 +1019,38 @@ wheels = [
 ]
 
 [[package]]
-name = "mlx-serve-embeddings"
+name = "mlx-vlm"
+version = "0.8.4"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "cryptography" },
+    { name = "datasets" },
+    { name = "fastapi" },
+    { name = "httpx" },
+    { name = "jinja2" },
+    { name = "llguidance" },
+    { name = "miniaudio" },
+    { name = "mlx" },
+    { name = "mlx-audio" },
+    { name = "numpy" },
+    { name = "opencv-python" },
+    { name = "pillow" },
+    { name = "python-multipart" },
+    { name = "requests" },
+    { name = "sentencepiece" },
+    { name = "starlette" },
+    { name = "tqdm" },
+    { name = "transformers" },
+    { name = "uvicorn" },
+    { name = "websockets" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/f2/1a/2d715f82ca4ac808bcf979c7da5d7efbe0c76156a89da04b15982ea195d9/mlx_vlm-0.8.4.tar.gz", hash = "sha256:b3a9d4d6f968690e3903ab320f8c0d9dd00f840a21f7ccfb884622aadf8b2eb0", size = 3246152, upload-time = "2026-12-07T16:35:51.767Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/45/0e/dec0256c4f14ad3dd09a063da7d70336a21ef2f32d10be7f68f2eba0e91c/mlx_vlm-0.8.4-py3-none-any.whl", hash = "sha256:0cd209b4917207dbbb60cfd8fb51ab5c48de3fd8410975c023f983c223acbe17", size = 4040174, upload-time = "2026-12-07T16:35:50.183Z" },
+]
+
+[[package]]
+name = "multimodal-embedding-server"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
@@ -1053,37 +1084,6 @@ dev = [
     { name = "mlx-embeddings", specifier = ">=0.1.0" },
     { name = "mlx-lm", specifier = ">=0.32.2" },
     { name = "pytest", specifier = ">=9.2.0" },
-]
-
-[[package]]
-name = "mlx-vlm"
-version = "0.8.4"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "cryptography" },
-    { name = "datasets" },
-    { name = "fastapi" },
-    { name = "httpx" },
-    { name = "jinja2" },
-    { name = "llguidance" },
-    { name = "miniaudio" },
-    { name = "mlx" },
-    { name = "mlx-audio" },
-    { name = "numpy" },
-    { name = "opencv-python" },
-    { name = "pillow" },
-    { name = "python-multipart" },
-    { name = "requests" },
-    { name = "sentencepiece" },
-    { name = "starlette" },
-    { name = "tqdm" },
-    { name = "transformers" },
-    { name = "uvicorn" },
-    { name = "websockets" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/f2/1a/2d715f82ca4ac808bcf979c7da5d7efbe0c76156a89da04b15982ea195d9/mlx_vlm-0.8.4.tar.gz", hash = "sha256:b3a9d4d6f968690e3903ab320f8c0d9dd00f840a21f7ccfb884622aadf8b2eb0", size = 3246152, upload-time = "2026-12-07T16:35:51.767Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/45/0e/dec0256c4f14ad3dd09a063da7d70336a21ef2f32d10be7f68f2eba0e91c/mlx_vlm-0.8.4-py3-none-any.whl", hash = "sha256:0cd209b4917207dbbb60cfd8fb51ab5c48de3fd8410975c023f983c223acbe17", size = 4040174, upload-time = "2026-12-07T16:35:50.183Z" },
 ]
 
 [[package]]

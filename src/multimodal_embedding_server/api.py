@@ -35,7 +35,7 @@ class EmbeddingsRequest(BaseModel):
 
 
 def create_app(embedder: Embedder, model_name: str, api_key: str = "") -> FastAPI:
-    app = FastAPI(title="mlx-serve-embeddings")
+    app = FastAPI(title="multimodal-embedding-server")
     one_at_a_time = threading.Lock()  # MLX runs one model call at a time
 
     @app.middleware("http")

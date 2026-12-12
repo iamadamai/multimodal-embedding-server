@@ -1,7 +1,7 @@
 [project]
-name = "mlx-serve-embeddings"
+name = "multimodal-embedding-server"
 version = "0.1.0"
-description = "Qwen3-VL-Embedding on Apple silicon, over an OpenAI/llama.cpp-style embeddings API"
+description = "Local server for multimodal embeddings (text and images in one vector space) over an OpenAI/llama.cpp-compatible API, running Qwen3-VL-Embedding on Apple silicon with MLX"
 authors = [
     { name = "iamadamai", email = "357979144+iamadamai@users.noreply.github.com" }
 ]
@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [project.scripts]
-mlx-serve-embeddings = "mlx_serve_embeddings:main"
+multimodal-embedding-server = "multimodal_embedding_server:main"
 
 [build-system]
 requires = ["uv_build>=0.13.15,<0.14.0"]

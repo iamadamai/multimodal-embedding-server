@@ -1,11 +1,14 @@
-# mlx-serve-embeddings
+# multimodal-embedding-server
 
-A small local server for [Qwen3-VL-Embedding](https://github.com/QwenLM/Qwen3-VL-Embedding)
-on Apple silicon. It embeds text, pictures, or both together into one vector space, and
-answers the embeddings API that OpenAI and llama.cpp's server use, so any client of those
-can call it.
+Local server for **multimodal embeddings**: text and images (video and audio next) into one
+vector space, over an OpenAI/llama.cpp-compatible `/v1/embeddings`.
 
-It is a stopgap until llama.cpp or Ollama run Qwen3-VL-Embedding's image path themselves:
+Many embedding servers take text only, even when the model behind them understands pictures.
+This one embeds pictures too, alone or together with text, so a search for "dog on a beach"
+finds the photo. It runs [Qwen3-VL-Embedding](https://github.com/QwenLM/Qwen3-VL-Embedding)
+on Apple silicon with MLX.
+
+It is meant as a stopgap until llama.cpp or Ollama run Qwen3-VL-Embedding's image path themselves:
 a client written against llama.cpp's multimodal format then only changes its address.
 
 ## Run
@@ -13,8 +16,8 @@ a client written against llama.cpp's multimodal format then only changes its add
 Needs macOS on Apple silicon and [uv](https://docs.astral.sh/uv/).
 
 ```bash
-uv run mlx-serve-embeddings                      # Qwen/Qwen3-VL-Embedding-2B on 127.0.0.1:8090
-uv run mlx-serve-embeddings --model Qwen/Qwen3-VL-Embedding-8B --port 8091
+uv run multimodal-embedding-server               # Qwen/Qwen3-VL-Embedding-2B on 127.0.0.1:8090
+uv run multimodal-embedding-server --model Qwen/Qwen3-VL-Embedding-8B --port 8091
 ```
 
 The first start downloads the model to the Hugging Face cache (about 4 GB for 2B, 16 GB for
